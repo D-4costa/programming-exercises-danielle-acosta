@@ -1,0 +1,28 @@
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\bin\Debug\net8.0\Exercise5.exe
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\bin\Debug\net8.0\Exercise5.deps.json
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\bin\Debug\net8.0\Exercise5.runtimeconfig.json
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\bin\Debug\net8.0\Exercise5.dll
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\bin\Debug\net8.0\Exercise5.pdb
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.dll
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\refint\Exercise5.dll
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.pdb
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\Exercise5.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\New folder (21)\Exercise5\obj\Debug\net8.0\ref\Exercise5.dll
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\bin\Debug\net8.0\Exercise5.exe
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\bin\Debug\net8.0\Exercise5.deps.json
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\bin\Debug\net8.0\Exercise5.runtimeconfig.json
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\bin\Debug\net8.0\Exercise5.dll
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\bin\Debug\net8.0\Exercise5.pdb
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.dll
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\refint\Exercise5.dll
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.pdb
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\Exercise5.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\programming-exercises-danielle-acosta\Exercise5\obj\Debug\net8.0\ref\Exercise5.dll
